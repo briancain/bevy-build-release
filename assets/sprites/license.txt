@@ -1,0 +1,13 @@
+Model Information:
+* title:	Placeholder Sprite Pack
+* source:	https://example.com/placeholder-sprite-pack
+* author:	Example Author (https://example.com/example-author)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+(This file demonstrates the credits format the bundle script understands. The
+scripts/bundle_assets.sh script scans for files named license.txt and pulls the
+title/author/source/license type fields into CREDITS.txt. Delete this when you
+add real assets, or keep one license.txt per asset that needs attribution.)

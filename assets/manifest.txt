@@ -1,0 +1,11 @@
+# Assets to include in release builds, one path per line, relative to assets/.
+#   - A directory copies its whole tree.
+#   - A file copies individually.
+#   - Lines starting with # and blank lines are ignored.
+#
+# If this file is deleted, the bundle script copies the ENTIRE assets/ directory
+# instead. Use this manifest to keep source files, unused experiments, and large
+# working files out of your shipped build.
+
+# --- sample (delete this and add your own) ---
+sprites

@@ -1,0 +1,15 @@
+# Builds the Linux release inside a container so the host's libc and system
+# libraries don't affect the output. Used by `make release-linux`.
+FROM rust:1.93-bookworm
+
+# Bevy's Linux build dependencies.
+RUN apt-get update && apt-get install -y \
+    pkg-config \
+    libasound2-dev \
+    libudev-dev \
+    libwayland-dev \
+    libxkbcommon-dev \
+    libvulkan-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /build

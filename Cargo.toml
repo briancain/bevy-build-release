@@ -1,0 +1,23 @@
+[package]
+# The build/release tooling reads this `name` to derive APP_NAME, the output
+# binary name, the release zip names, and the container volume names. Rename
+# this one field and the entire toolchain follows automatically.
+name = "bevy-game"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+bevy = "0.18"
+
+[profile.dev]
+opt-level = 1
+
+# Optimize dependencies even in dev builds: faster runtime with no extra cost to
+# your own iterative compile times.
+[profile.dev.package."*"]
+opt-level = 3
+
+# Strip symbols from distributable release builds to shrink the binary.
+[profile.release]
+strip = true
